@@ -1,0 +1,10 @@
+[fair_value]
+vol_scale = 1.0
+book_weight = 0.15
+depth_weight = 0.10
+
+[orderbook]
+w_micro_dev = 0.450
+w_weighted_imb = 0.350
+w_imbalance = 0.200
+ema_alpha = 0.150
